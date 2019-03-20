@@ -49,4 +49,4 @@ here's an example
 
 and try it! talk to him and keep training
 
-let's create a new intent that has an entity
+let's create a new [intent](https://github.com/xpandit/azurewebinar_cognitiveservices/wiki/LUIS2)that has an entity
