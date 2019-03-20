@@ -14,4 +14,4 @@ First Create a function bot in [azure](https://portal.azure.com/)
 
 You can test it directly in the web chat, it's using a common LUIS
 
-Now, let's prepare our own LUIS
+Now, let's prepare our own [LUIS](https://github.com/xpandit/azurewebinar_cognitiveservices/wiki/LUIS)
